@@ -1,6 +1,10 @@
+import { Box, Typography, Card, Button } from "@mui/material"
+
 function Contacto() {
-    return(
-        <h1>Contacto</h1>
+    return (
+        <Box>
+            <Typography>Contacto</Typography>
+        </Box>
 
 
     )

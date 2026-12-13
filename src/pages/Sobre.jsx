@@ -1,6 +1,10 @@
+import { Box, Typography, Card, Button } from "@mui/material"
+
 function Sobre() {
     return(
-        <h1>Sobre</h1>
+        <Box>
+            <Typography>Sobre</Typography>
+        </Box>
 
 
     )

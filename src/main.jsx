@@ -12,9 +12,8 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Inicio />
     <Tecnologias />
-    <Sobre />
     <Proyectos />
+    <Sobre />
     <Contacto />
-
   </StrictMode>
 )
