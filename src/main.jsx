@@ -13,7 +13,6 @@ createRoot(document.getElementById('root')).render(
     <Inicio />
     <Tecnologias />
     <Proyectos />
-    <Sobre />
     <Contacto />
   </StrictMode>
 )
