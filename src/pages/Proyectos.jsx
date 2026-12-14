@@ -16,12 +16,12 @@ function Proyectos() {
                     </Box>
 
                     <Typography sx={{fontWeight:'bold', fontSize:'20px'}}>
-                        Plataforma E-commerce
+                        Clon de mercado libre
                     </Typography>
 
                     <Typography sx={{fontSize:'15px'}}>
-                        Desarrolle una plataforma de E-commerce<br />
-                        mediante desarrollo web y una app funcional
+                        Se realizo un clon de la pagina de mercado libre, 
+                        landing page y menu con una apariencia y funcionalidad estandar
                     </Typography>
 
                     <Box sx={{ display: 'flex', gap:'10px',marginTop:'10px'}}/*Botones*/>
@@ -38,12 +38,11 @@ function Proyectos() {
                     </Box>
 
                     <Typography sx={{fontWeight:'bold', fontSize:'20px'}}>
-                        Plataforma E-commerce
+                        Clon de Carls JR
                     </Typography>
 
                     <Typography sx={{fontSize:'15px'}}>
-                        Desarrolle una plataforma de E-commerce<br />
-                        mediante desarrollo web y una app funcional
+                        Se desarrollo un clon de la pagina de mercado libre, incluyendo todos los submenus y base de datos
                     </Typography>
 
                     <Box sx={{ display: 'flex', gap:'10px',marginTop:'10px'}}/*Botones*/>
@@ -60,12 +59,11 @@ function Proyectos() {
                     </Box>
 
                     <Typography sx={{fontWeight:'bold', fontSize:'20px'}}>
-                        Plataforma E-commerce
+                        Sistema de lavanderia
                     </Typography>
 
                     <Typography sx={{fontSize:'15px'}}>
-                        Desarrolle una plataforma de E-commerce<br />
-                        mediante desarrollo web y una app funcional
+                        Se desarrollo un sistema completo de gestion de usuarios y pedidos de lavanderia con gestion de roles
                     </Typography>
 
                     <Box sx={{ display: 'flex', gap:'10px',marginTop:'10px'}}/*Botones*/>
@@ -82,12 +80,11 @@ function Proyectos() {
                     </Box>
 
                     <Typography sx={{fontWeight:'bold', fontSize:'20px'}}>
-                        Plataforma E-commerce
+                        Inventario de computo
                     </Typography>
 
                     <Typography sx={{fontSize:'15px'}}>
-                        Desarrolle una plataforma de E-commerce<br />
-                        mediante desarrollo web y una app funcional
+                        Se desarrollo el sistema de inventario de un laboratorio de computo, con gestion de roles y estados
                     </Typography>
 
                     <Box sx={{ display: 'flex', gap:'10px',marginTop:'10px'}}/*Botones*/>
@@ -104,12 +101,11 @@ function Proyectos() {
                     </Box>
 
                     <Typography sx={{fontWeight:'bold', fontSize:'20px'}}>
-                        Plataforma E-commerce
+                        Pagina de desarrollo web
                     </Typography>
 
                     <Typography sx={{fontSize:'15px'}}>
-                        Desarrolle una plataforma de E-commerce<br />
-                        mediante desarrollo web y una app funcional
+                        Se desarrollo la landing page de una empresa de desarrollo de aplicaciones y software
                     </Typography>
 
                     <Box sx={{ display: 'flex', gap:'10px',marginTop:'10px'}}/*Botones*/>
@@ -126,12 +122,11 @@ function Proyectos() {
                     </Box>
 
                     <Typography sx={{fontWeight:'bold', fontSize:'20px'}}>
-                        Plataforma E-commerce
+                        Tester de contraseñas
                     </Typography>
 
                     <Typography sx={{fontSize:'15px'}}>
-                        Desarrolle una plataforma de E-commerce<br />
-                        mediante desarrollo web y una app funcional
+                        Se desarrollo un sistema que analiza las contraseñas y mide su seguridad en base a metricas estadar en seguridad
                     </Typography>
 
                     <Box sx={{ display: 'flex', gap:'10px',marginTop:'10px'}}/*Botones*/>
