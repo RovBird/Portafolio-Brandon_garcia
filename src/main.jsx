@@ -11,6 +11,7 @@ import Contacto from './pages/Contacto'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Inicio />
+    <Sobre />
     <Tecnologias />
     <Proyectos />
     <Contacto />

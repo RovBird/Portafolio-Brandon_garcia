@@ -3,11 +3,11 @@ import { Box, Typography, Card, Button } from "@mui/material"
 function Proyectos() {
     return (
         <Box /*Tecnologias*/>
-            <Typography sx={{fontSize:'40px', fontWeight:'bold'}}/*Titulo*/>
+            <Typography sx={{fontSize:'40px', fontWeight:'bold', display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center'}}/*Titulo*/>
                 Proyectos destacados
             </Typography>
 
-            <Box sx={{display:'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap:'20px'}}/*Tarjetas*/>
+            <Box sx={{display:'grid', gridTemplateColumns: 'repeat(3, 300px)', gap:'20px', alignItems:'center', justifyContent:'center'}}/*Tarjetas*/>
 
                 <Box sx={{ borderRadius:'10px',boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px' }}/*Tarjeta 1*/>
 

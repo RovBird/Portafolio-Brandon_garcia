@@ -5,34 +5,34 @@ function Tecnologias() {
         <Box /*Tecnologias-seccion*/>
             <Typography sx={{display:'flex',color:'black',fontWeight:'bold',fontSize:'40px',justifyContent:'center'}}>Tecnologias</Typography>
 
-            <Box sx={{display:'grid', gridTemplateColumns: 'repeat(3, 1fr)', justifyContent:'center', alignItems:'center', gap:'2px'}}/*Iconos-tecnologias*/>
+            <Box sx={{display:'grid', gridTemplateColumns: 'repeat(3, 150px)', gap:'20px', alignItems:'center', justifyContent:'center', marginTop:'10px'}}/*Iconos-tecnologias*/>
 
-                <Card sx={{maxWidth:'100px'}}>
+                <Card sx={{display:'flex',flexDirection:'column',maxWidth:'100px', justifyContent:'center', alignItems:'center'}}>
                     <Box /*imagen-tarjeta*/component="img" src="./react.png" sx={{height:'40px',width:'40px'}}></Box>
                     <Box /*Nombre tecnologia*/sx={{display:'flex',alignItems:'center'}}><Typography>React</Typography></Box>
                 </Card>
 
-                <Card sx={{display:'flex'}}>
+                <Card sx={{display:'flex',flexDirection:'column',maxWidth:'100px', justifyContent:'center', alignItems:'center'}}>
                     <Box /*imagen-tarjeta*/component="img" src="./react.png" sx={{height:'40px',width:'40px'}}></Box>
                     <Box /*Nombre tecnologia*/sx={{display:'flex',alignItems:'center'}}><Typography>React</Typography></Box>
                 </Card>
 
-                <Card sx={{display:'flex'}}>
+                <Card sx={{display:'flex',flexDirection:'column',maxWidth:'100px', justifyContent:'center', alignItems:'center'}}>
                     <Box /*imagen-tarjeta*/component="img" src="./react.png" sx={{height:'40px',width:'40px'}}></Box>
                     <Box /*Nombre tecnologia*/sx={{display:'flex',alignItems:'center'}}><Typography>React</Typography></Box>
                 </Card>
 
-                <Card sx={{display:'flex'}}>
+                <Card sx={{display:'flex',flexDirection:'column',maxWidth:'100px', justifyContent:'center', alignItems:'center'}}>
                     <Box /*imagen-tarjeta*/component="img" src="./react.png" sx={{height:'40px',width:'40px'}}></Box>
                     <Box /*Nombre tecnologia*/sx={{display:'flex',alignItems:'center'}}><Typography>React</Typography></Box>
                 </Card>
 
-                <Card sx={{display:'flex'}}>
+                <Card sx={{display:'flex',flexDirection:'column',maxWidth:'100px', justifyContent:'center', alignItems:'center'}}>
                     <Box /*imagen-tarjeta*/component="img" src="./react.png" sx={{height:'40px',width:'40px'}}></Box>
                     <Box /*Nombre tecnologia*/sx={{display:'flex',alignItems:'center'}}><Typography>React</Typography></Box>
                 </Card>
                 
-                <Card sx={{display:'flex'}}>
+                <Card sx={{display:'flex',flexDirection:'column',maxWidth:'100px', justifyContent:'center', alignItems:'center'}}>
                     <Box /*imagen-tarjeta*/component="img" src="./react.png" sx={{height:'40px',width:'40px'}}></Box>
                     <Box /*Nombre tecnologia*/sx={{display:'flex',alignItems:'center'}}><Typography>React</Typography></Box>
                 </Card>

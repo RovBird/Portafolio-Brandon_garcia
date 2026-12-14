@@ -2,7 +2,7 @@ import {Box, Button, Typography} from '@mui/material'
 function Inicio() {
     return(        
         <Box sx={{display:'flex', backgroundColor:'#1c1c1c'}}/*Hero*/>
-            <Box /*Hero-Texto*/>
+            <Box sx={{display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center'}}/*Hero-Texto*/>
                 <Typography sx={{fontSize: '50px', color:'white',fontWeight:'bold',textAlign:'left', marginLeft:'20px'}}>
                     Hola, soy<br />
                     ingeniero de<br/>
@@ -30,7 +30,7 @@ function Inicio() {
                 </Box>   
             </Box>
 
-            <Box /*Renegul*/component="img" src='./heroimg1.png' sx={{width:'450px',display:'flex',marginLeft:'180px'}}>
+            <Box /*Renegul*/component="img" src='./heroimg1.png' sx={{display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center',width:'450px',marginLeft:'180px'}}>
 
             </Box>
             
