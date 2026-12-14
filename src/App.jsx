@@ -9,7 +9,7 @@ import Contacto from './pages/Contacto'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/portafolio-brandon">
       <Navbar />
       <Routes>
         <Route path="/" element={<Inicio />} />
