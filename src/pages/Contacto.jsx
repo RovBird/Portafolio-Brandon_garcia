@@ -2,7 +2,7 @@ import { Box, Typography, Card, Button } from "@mui/material"
 
 function Contacto() {
     return (
-        <Box sx={{marginTop:'20px'}}/*Contacto*/>
+        <Box sx={{marginTop:'20px',backgroundColor:'#F5F0E6'}}/*Contacto*/>
 
             <Box sx={{display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center'}}>
 

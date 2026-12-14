@@ -2,7 +2,7 @@ import { Box, Typography,Card} from "@mui/material"
 
 function Tecnologias() {
     return(
-        <Box /*Tecnologias-seccion*/>
+        <Box sx={{backgroundColor: '#F5F0E6',marginTop:'20px'}}/*Tecnologias-seccion*/>
             <Typography sx={{display:'flex',color:'black',fontWeight:'bold',fontSize:'40px',justifyContent:'center'}}>Tecnologias</Typography>
 
             <Box sx={{display:'grid', gridTemplateColumns: 'repeat(3, 150px)', gap:'20px', alignItems:'center', justifyContent:'center', marginTop:'10px'}}/*Iconos-tecnologias*/>

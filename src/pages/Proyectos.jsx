@@ -2,14 +2,14 @@ import { Box, Typography, Card, Button } from "@mui/material"
 
 function Proyectos() {
     return (
-        <Box /*Tecnologias*/>
-            <Typography sx={{fontSize:'40px', fontWeight:'bold', display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center'}}/*Titulo*/>
+        <Box sx={{backgroundColor: '#1c1c1c', marginTop:'20px'}}/*Tecnologias*/>
+            <Typography sx={{color:'#F5F0E6',fontSize:'40px', fontWeight:'bold', display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center'}}/*Titulo*/>
                 Proyectos destacados
             </Typography>
 
             <Box sx={{display:'grid', gridTemplateColumns: 'repeat(3, 300px)', gap:'20px', alignItems:'center', justifyContent:'center'}}/*Tarjetas*/>
 
-                <Box sx={{ borderRadius:'10px',boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px' }}/*Tarjeta 1*/>
+                <Box sx={{ borderRadius:'10px',boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px',backgroundColor:'#F5F0E6', borderRadius:'12px'}}/*Tarjeta 1*/>
 
                     <Box sx={{ height: '150px', width: '300px' }} component="img" src="./orange.png">
 
@@ -31,7 +31,7 @@ function Proyectos() {
 
                 </Box>
 
-                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px' }}/*Tarjeta 1*/>
+                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px',backgroundColor:'#F5F0E6', borderRadius:'12px' }}/*Tarjeta 1*/>
 
                     <Box sx={{ height: '150px', width: '300px' }} component="img" src="./orange.png">
 
@@ -53,7 +53,7 @@ function Proyectos() {
 
                 </Box>
 
-                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px' }}/*Tarjeta 1*/>
+                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px', backgroundColor:'#F5F0E6', borderRadius:'12px'}}/*Tarjeta 1*/>
 
                     <Box sx={{ height: '150px', width: '300px' }} component="img" src="./orange.png">
 
@@ -75,7 +75,7 @@ function Proyectos() {
 
                 </Box>
 
-                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px' }}/*Tarjeta 1*/>
+                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px',backgroundColor:'#F5F0E6', borderRadius:'12px'}}/*Tarjeta 1*/>
 
                     <Box sx={{ height: '150px', width: '300px' }} component="img" src="./orange.png">
 
@@ -97,7 +97,7 @@ function Proyectos() {
 
                 </Box>
 
-                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px' }}/*Tarjeta 1*/>
+                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px', backgroundColor:'#F5F0E6', borderRadius:'12px'}}/*Tarjeta 1*/>
 
                     <Box sx={{ height: '150px', width: '300px' }} component="img" src="./orange.png">
 
@@ -119,7 +119,7 @@ function Proyectos() {
 
                 </Box>
 
-                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px' }}/*Tarjeta 1*/>
+                <Box sx={{ boxShadow: '0px 2px 4px', height: '2    00px', maxWidth: '300px', maxHeight: '500px',backgroundColor:'#F5F0E6', borderRadius:'12px' }}/*Tarjeta 1*/>
 
                     <Box sx={{ height: '150px', width: '300px' }} component="img" src="./orange.png">
 

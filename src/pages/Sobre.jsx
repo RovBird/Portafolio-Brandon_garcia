@@ -2,7 +2,7 @@ import { Box, Typography, Card, Button } from "@mui/material"
 
 function Sobre() {
     return(
-        <Box sx={{display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center'}}/*Sobre mi*/>
+        <Box sx={{backgroundColor:'#F5F0E6',display:'flex',justifyContent:'center', flexDirection:'column', alignItems:'center'}}/*Sobre mi*/>
             <Typography sx={{fontSize:'40px', fontWeight:'bold'}}>Sobre mi</Typography>
             
             <Box sx={{display:'flex'}}/*sobre-info*/>
